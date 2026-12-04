@@ -12,7 +12,7 @@ stackSummaryLines =
   , "  (FinSc-Box -> FinSc-Space -> FinSc-Lens -> Finite-Science)    "
   , "================================================================"
   , "  Stack layers loaded cleanly via `import FiniteScience`:"
-  , "    * Layer 1 (FinSc-Box)   : Pure multiset, Maxel, GohBound & Dec/Subset core"
+  , "    * Layer 1 (FinSc-Box)   : Pure nested Box, HereditaryMSet, GohBound & Dec/Subset core"
   , "    * Layer 2 (FinSc-Space) : Rational Affine/Projective geometry & blind dynamics"
   , "    * Layer 3 (FinSc-Lens)  : Non-perturbing horizons, readouts & BlackBoxLab"
   , "    * Layer 4 (Interface)   : Reserved for top-level application / UI"

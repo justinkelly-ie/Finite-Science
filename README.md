@@ -5,7 +5,7 @@
 All mathematics, blind dynamics, non-perturbing observer lenses, and experimental verification suites are cleanly separated across a strict four-layer DAG so each library's `*-Wiki` tests only need to rerun when that library changes:
 
 ```text
-FinSc-Box       (Layer 1: Pure Box, HereditaryMSet, Maxel, Space n, GohBound, Dec/Subset)
+FinSc-Box       (Layer 1: Pure Nested Box, HereditaryMSet, Space n, GohBound, Dec/Subset)
     │             └── Verified by FinSc-Box-Wiki
     ▼
 FinSc-Space     (Layer 2: Geometry.{Affine, Projective} + Blind Dynamics — App1, NoThrow)
@@ -22,7 +22,7 @@ Finite-Science  (Layer 4: Clean Top-of-Stack Facade & Eventual Interface Shell)
 
 ## Architecture & Incremental Verification
 
-- **[`FinSc-Box`](../FinSc-Box)** & **[`FinSc-Box-Wiki`](../FinSc-Box-Wiki):** Domain-free multiset, `Maxel`, `QuadraticTriple`, `BlackRedZoom`, `MultisetCodec`, streaming peel-work ordering, and QuickCheck property tests.
+- **[`FinSc-Box`](../FinSc-Box)** & **[`FinSc-Box-Wiki`](../FinSc-Box-Wiki):** Domain-free nested `Box` & `HereditaryMSet` algebra, `QuadraticTriple`, `BlackRedZoom`, `MultisetCodec`, streaming peel-work ordering, and QuickCheck property tests.
 - **[`FinSc-Space`](../FinSc-Space)** & **[`FinSc-Space-Wiki`](../FinSc-Space-Wiki):** Affine & projective rational trigonometry (`Proportion`, `Rotor`, Chromogeometry, Special Relativity, Regge curvature) plus frame-blind local evolution (`ClosedBox`, zero-tag 5-shape root codec).
 - **[`FinSc-Lens`](../FinSc-Lens)** & **[`FinSc-Lens-Wiki`](../FinSc-Lens-Wiki):** Observer horizons (`HorizonSpec`, `Dec`/`Subset` boundary guards), `TopologicalRelic` skeletons, exact `Proportion` / `Rotor` readouts, polymorphic `BlackBoxLab`, and the complete multi-observer experimental audit suite (supports `--quick` for fast iteration).
 - **[`Finite-Science`](src/FiniteScience.idr):** Kept intentionally lean as the Layer 4 application facade (`import FiniteScience`) and entry point (`FiniteScience.Main`), reserved for an eventual user/application interface without coupling to lower-layer test suites.
@@ -37,7 +37,7 @@ Finite-Science  (Layer 4: Clean Top-of-Stack Facade & Eventual Interface Shell)
 ### Build in Topological Order
 
 ```bash
-# 1. Layer 1: Core Multiset & Maxel Algebra
+# 1. Layer 1: Core Multiset & Nested Box Algebra
 cd FinSc-Box && idris2 --build FinSc-Box.ipkg && idris2 --install FinSc-Box.ipkg && cd ..
 
 # 2. Layer 2: Rational Geometry & Blind Local Evolution
