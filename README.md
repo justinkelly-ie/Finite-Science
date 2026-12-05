@@ -1,3 +1,7 @@
+---
+title: Finite-Science README
+---
+
 # Finite-Science
 
 **Top-of-the-stack application and interface shell built purely from finite multisets of Black (`+1`) and Red (`-1`) boxes — no floating-point numbers, no pre-built grid walls, and no external clock.**
