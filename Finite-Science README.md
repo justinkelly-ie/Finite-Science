@@ -24,7 +24,7 @@ Finite-Science  (Layer 4: Clean Top-of-Stack Facade & Eventual Interface Shell)
 
 - **[`FinSc-Box`](../FinSc-Box)** & **[`FinSc-Box-Wiki`](../FinSc-Box-Wiki):** Domain-free nested `Box` & `HereditaryMSet` algebra, `QuadraticTriple`, `BlackRedZoom`, `MultisetCodec`, streaming peel-work ordering, and QuickCheck property tests.
 - **[`FinSc-Space`](../FinSc-Space)** & **[`FinSc-Space-Wiki`](../FinSc-Space-Wiki):** Affine & projective rational trigonometry (`Proportion`, `Rotor`, Chromogeometry, Special Relativity, Regge curvature) plus frame-blind local evolution (`ClosedBox`, zero-tag 5-shape root codec).
-- **[`FinSc-Lens`](../FinSc-Lens)** & **[`FinSc-Lens-Wiki`](../FinSc-Lens-Wiki):** Observer horizons (`HorizonSpec`, `Dec`/`Subset` boundary guards), `TopologicalRelic` skeletons, exact `Proportion` / `Rotor` readouts, polymorphic `BlackBoxLab`, and the complete multi-observer experimental audit suite (supports `--quick` for fast iteration).
+- **[`FinSc-Lens`](../FinSc-Lens)** & **[`FinSc-Lens-Wiki`](../FinSc-Lens-Wiki/FinSc-Lens-Wiki%20README.md):** Observer horizons (`HorizonSpec`, `Dec`/`Subset` boundary guards), `TopologicalRelic` skeletons, exact `Proportion` / `Rotor` readouts, polymorphic `BlackBoxLab`, and the complete multi-observer experimental audit suite (supports `--quick` for fast iteration).
 - **[`Finite-Science`](src/FiniteScience.idr):** Kept intentionally lean as the Layer 4 application facade (`import FiniteScience`) and entry point (`FiniteScience.Main`), reserved for an eventual user/application interface without coupling to lower-layer test suites.
 
 ---
