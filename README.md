@@ -42,16 +42,16 @@ Finite-Science  (Layer 4: Clean Top-of-Stack Facade & Eventual Interface Shell)
 
 ```bash
 # 1. Layer 1: Core Multiset & Nested Box Algebra
-cd FinSc-Box && idris2 --build FinSc-Box.ipkg && idris2 --install FinSc-Box.ipkg && cd ..
+cd FinSc-Box && idris2 --build finsc-box.ipkg && idris2 --install finsc-box.ipkg && cd ..
 
 # 2. Layer 2: Rational Geometry & Blind Local Evolution
-cd FinSc-Space && idris2 --build FinSc-Space.ipkg && idris2 --install FinSc-Space.ipkg && cd ..
+cd FinSc-Space && idris2 --build finsc-space.ipkg && idris2 --install finsc-space.ipkg && cd ..
 
 # 3. Layer 3: Non-Perturbing Observer Library & BlackBoxLab
-cd FinSc-Lens && idris2 --build FinSc-Lens.ipkg && idris2 --install FinSc-Lens.ipkg && cd ..
+cd FinSc-Lens && idris2 --build finsc-lens.ipkg && idris2 --install finsc-lens.ipkg && cd ..
 
 # 4. Layer 4: Application Shell
-cd Finite-Science && idris2 --build Finite-Science.ipkg && ./build/exec/finite-science
+cd Finite-Science && idris2 --build finite-science.ipkg && ./build/exec/finite-science
 ```
 
 To run tests for any individual layer, build and run its corresponding `*-Wiki` repository (`finsc-box-wiki`, `finsc-space-wiki`, `finsc-lens-wiki`, or `finite-science-wiki`).
