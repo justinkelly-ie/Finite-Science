@@ -13,7 +13,7 @@ stackSummaryLines =
   , "================================================================"
   , "  Stack layers loaded cleanly via `import FiniteScience`:"
   , "    * Layer 1 (FinSc-Box)       : Pure nested Box, RecBox, PolyNumber & Dec/Subset core"
-  , "    * Layer 2 (FinSc-SpaceTime) : TimeStream, Affine/Projective/SpreadPoly & blind dynamics"
+  , "    * Layer 2 (FinSc-SpaceTime) : Time.{Horizon, Stream}, Affine/Projective/GohSpread & blind dynamics"
   , "    * Layer 3 (FinSc-Lens)  : Non-perturbing horizons, readouts & BlackBoxLab"
   , "    * Layer 4 (Interface)   : Reserved for top-level application / UI"
   , "  Run each library's companion `*-Wiki` binary to verify that layer's tests."

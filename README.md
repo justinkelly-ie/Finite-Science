@@ -12,7 +12,7 @@ All mathematics, blind dynamics, non-perturbing observer lenses, and experimenta
 FinSc-Box       (Layer 1: Pure Nested Box, RecBox, PolyNumber, Space n, Dec/Subset)
     │             └── Verified by FinSc-Box-Wiki
     ▼
-FinSc-SpaceTime (Layer 2: TimeStream, Geometry.{Affine, Projective, SpreadPoly} + Blind Dynamics — App1, NoThrow)
+FinSc-SpaceTime (Layer 2: Time.{Horizon, Stream}, Geometry.{Affine, Projective, GohSpread} + Blind Dynamics — App1, NoThrow)
     │             └── Verified by FinSc-SpaceTime-Wiki
     ▼
 FinSc-Lens      (Layer 3: ExternalLens, Horizons, Proportion/Rotor Readouts & BlackBoxLab)
@@ -27,7 +27,7 @@ Finite-Science  (Layer 4: Clean Top-of-Stack Facade & Eventual Interface Shell)
 ## Architecture & Incremental Verification
 
 - **[`FinSc-Box`](../FinSc-Box)** & **[`FinSc-Box-Wiki`](../FinSc-Box-Wiki):** Domain-free nested `Box` & `RecBox` algebra, `PolyNumber`, `QuadraticTriple`, `MultisetCodec`, streaming peel-work ordering, and QuickCheck property tests.
-- **[`FinSc-SpaceTime`](../FinSc-SpaceTime)** & **[`FinSc-SpaceTime-Wiki`](../FinSc-SpaceTime-Wiki):** `TimeStream` horizons/pacing, affine & projective rational trigonometry (`Proportion`, `Rotor`, `SpreadPoly`, Chromogeometry, Special Relativity, Regge curvature) plus frame-blind local evolution (`ClosedBox`, zero-tag 5-shape root codec).
+- **[`FinSc-SpaceTime`](../FinSc-SpaceTime)** & **[`FinSc-SpaceTime-Wiki`](../FinSc-SpaceTime-Wiki):** `Time.{Horizon, Stream}` horizons/pacing, affine & projective rational trigonometry (`Proportion`, `Rotor`, `GohSpread`, Chromogeometry, Special Relativity, Regge curvature) plus frame-blind local evolution (`ClosedBox`, zero-tag 5-shape root codec).
 - **[`FinSc-Lens`](../FinSc-Lens)** & **[`FinSc-Lens-Wiki`](../FinSc-Lens-Wiki/README.md):** Observer horizons (`HorizonSpec`, `Dec`/`Subset` boundary guards), `TopologicalRelic` skeletons, exact `Proportion` / `Rotor` readouts, polymorphic `BlackBoxLab`, and the complete multi-observer experimental audit suite (supports `--quick` for fast iteration).
 - **[`Finite-Science`](src/FiniteScience.idr):** Kept intentionally lean as the Layer 4 application facade (`import FiniteScience`) and entry point (`FiniteScience.Main`), reserved for an eventual user/application interface without coupling to lower-layer test suites.
 
