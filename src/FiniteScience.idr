@@ -1,7 +1,7 @@
 module FiniteScience
 
 import public FinScBox
-import public FinScSpace
+import public FinScSpaceTime
 import public FinScLens
 
 %default total

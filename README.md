@@ -9,13 +9,13 @@ title: Finite-Science README
 All mathematics, blind dynamics, non-perturbing observer lenses, and experimental verification suites are cleanly separated across a strict four-layer DAG so each library's `*-Wiki` tests only need to rerun when that library changes:
 
 ```text
-FinSc-Box       (Layer 1: Pure Nested Box, RecBox, Space n, GohBound, Dec/Subset)
+FinSc-Box       (Layer 1: Pure Nested Box, RecBox, PolyNumber, Space n, Dec/Subset)
     │             └── Verified by FinSc-Box-Wiki
     ▼
-FinSc-Space     (Layer 2: Geometry.{Affine, Projective} + Blind Dynamics — App1, NoThrow)
-    │             └── Verified by FinSc-Space-Wiki
+FinSc-SpaceTime (Layer 2: TimeStream, Geometry.{Affine, Projective, SpreadPoly} + Blind Dynamics — App1, NoThrow)
+    │             └── Verified by FinSc-SpaceTime-Wiki
     ▼
-FinSc-Lens      (Layer 3: Non-Perturbing Horizons, Proportion/Rotor Readouts & BlackBoxLab)
+FinSc-Lens      (Layer 3: ExternalLens, Horizons, Proportion/Rotor Readouts & BlackBoxLab)
     │             └── Verified by FinSc-Lens-Wiki (includes full multi-observer experiment suite)
     ▼
 Finite-Science  (Layer 4: Clean Top-of-Stack Facade & Eventual Interface Shell)
@@ -26,8 +26,8 @@ Finite-Science  (Layer 4: Clean Top-of-Stack Facade & Eventual Interface Shell)
 
 ## Architecture & Incremental Verification
 
-- **[`FinSc-Box`](../FinSc-Box)** & **[`FinSc-Box-Wiki`](../FinSc-Box-Wiki):** Domain-free nested `Box` & `RecBox` algebra, `QuadraticTriple`, `BlackRedZoom`, `MultisetCodec`, streaming peel-work ordering, and QuickCheck property tests.
-- **[`FinSc-Space`](../FinSc-Space)** & **[`FinSc-Space-Wiki`](../FinSc-Space-Wiki):** Affine & projective rational trigonometry (`Proportion`, `Rotor`, Chromogeometry, Special Relativity, Regge curvature) plus frame-blind local evolution (`ClosedBox`, zero-tag 5-shape root codec).
+- **[`FinSc-Box`](../FinSc-Box)** & **[`FinSc-Box-Wiki`](../FinSc-Box-Wiki):** Domain-free nested `Box` & `RecBox` algebra, `PolyNumber`, `QuadraticTriple`, `MultisetCodec`, streaming peel-work ordering, and QuickCheck property tests.
+- **[`FinSc-SpaceTime`](../FinSc-SpaceTime)** & **[`FinSc-SpaceTime-Wiki`](../FinSc-SpaceTime-Wiki):** `TimeStream` horizons/pacing, affine & projective rational trigonometry (`Proportion`, `Rotor`, `SpreadPoly`, Chromogeometry, Special Relativity, Regge curvature) plus frame-blind local evolution (`ClosedBox`, zero-tag 5-shape root codec).
 - **[`FinSc-Lens`](../FinSc-Lens)** & **[`FinSc-Lens-Wiki`](../FinSc-Lens-Wiki/README.md):** Observer horizons (`HorizonSpec`, `Dec`/`Subset` boundary guards), `TopologicalRelic` skeletons, exact `Proportion` / `Rotor` readouts, polymorphic `BlackBoxLab`, and the complete multi-observer experimental audit suite (supports `--quick` for fast iteration).
 - **[`Finite-Science`](src/FiniteScience.idr):** Kept intentionally lean as the Layer 4 application facade (`import FiniteScience`) and entry point (`FiniteScience.Main`), reserved for an eventual user/application interface without coupling to lower-layer test suites.
 
@@ -45,7 +45,7 @@ Finite-Science  (Layer 4: Clean Top-of-Stack Facade & Eventual Interface Shell)
 cd FinSc-Box && idris2 --build finsc-box.ipkg && idris2 --install finsc-box.ipkg && cd ..
 
 # 2. Layer 2: Rational Geometry & Blind Local Evolution
-cd FinSc-Space && idris2 --build finsc-space.ipkg && idris2 --install finsc-space.ipkg && cd ..
+cd FinSc-SpaceTime && idris2 --build finsc-spacetime.ipkg && idris2 --install finsc-spacetime.ipkg && cd ..
 
 # 3. Layer 3: Non-Perturbing Observer Library & BlackBoxLab
 cd FinSc-Lens && idris2 --build finsc-lens.ipkg && idris2 --install finsc-lens.ipkg && cd ..
@@ -54,7 +54,7 @@ cd FinSc-Lens && idris2 --build finsc-lens.ipkg && idris2 --install finsc-lens.i
 cd Finite-Science && idris2 --build finite-science.ipkg && ./build/exec/finite-science
 ```
 
-To run tests for any individual layer, build and run its corresponding `*-Wiki` repository (`finsc-box-wiki`, `finsc-space-wiki`, `finsc-lens-wiki`, or `finite-science-wiki`).
+To run tests for any individual layer, build and run its corresponding `*-Wiki` repository (`finsc-box-wiki`, `finsc-spacetime-wiki`, `finsc-lens-wiki`, or `finite-science-wiki`).
 
 ## License
 

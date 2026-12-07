@@ -1,12 +1,12 @@
 package finite-science
 version = 0.6.0
 authors = "Justin Kelly"
-brief   = "finite-science: Top-of-Stack Application & Interface Shell over FinSc-Box, FinSc-Space, and FinSc-Lens"
+brief   = "finite-science: Top-of-Stack Application & Interface Shell over FinSc-Box, FinSc-SpaceTime, and FinSc-Lens"
 
 depends = base >= 0.8.0
         , linear
         , finsc-box
-        , finsc-space
+        , finsc-spacetime
         , finsc-lens
 
 sourcedir = "src"
