@@ -18,7 +18,10 @@ FinSc-SpaceTime (Layer 2: Time.{Horizon, Stream}, Geometry.{Affine, Projective, 
 FinSc-Lens      (Layer 3: ExternalLens, Horizons, Proportion/Rotor Readouts & BlackBoxLab)
     │             └── Verified by FinSc-Lens-Wiki (includes full multi-observer experiment suite)
     ▼
-Finite-Science  (Layer 4: Clean Top-of-Stack Facade & Eventual Interface Shell)
+FinSc-Physics   (Layer 4: Variational Mechanics, Gauge/Spin & Conservation Laws)
+    │             └── Verified by FinSc-Physics-Wiki
+    ▼
+Finite-Science  (Top-of-Stack Application Facade & Eventual Interface Shell; optional Layer 5: FinSc-Action-Dynamics)
                   └── Documented by Finite-Science-Wiki
 ```
 
@@ -29,7 +32,9 @@ Finite-Science  (Layer 4: Clean Top-of-Stack Facade & Eventual Interface Shell)
 - **[`FinSc-Box`](../FinSc-Box)** & **[`FinSc-Box-Wiki`](../FinSc-Box-Wiki):** Domain-free nested `Box` & `RecBox` algebra, `PolyNumber`, `QuadraticTriple`, `MultisetCodec`, streaming peel-work ordering, and QuickCheck property tests.
 - **[`FinSc-SpaceTime`](../FinSc-SpaceTime)** & **[`FinSc-SpaceTime-Wiki`](../FinSc-SpaceTime-Wiki):** `Time.{Horizon, Stream}` horizons/pacing, affine & projective rational trigonometry (`Proportion`, `Rotor`, `GohSpread`, Chromogeometry, Special Relativity, Regge curvature) plus frame-blind local evolution (`ClosedBox`, zero-tag 5-shape root codec).
 - **[`FinSc-Lens`](../FinSc-Lens)** & **[`FinSc-Lens-Wiki`](../FinSc-Lens-Wiki/README.md):** Observer horizons (`HorizonSpec`, `Dec`/`Subset` boundary guards), `TopologicalRelic` skeletons, exact `Proportion` / `Rotor` readouts, polymorphic `BlackBoxLab`, and the complete multi-observer experimental audit suite (supports `--quick` for fast iteration).
-- **[`Finite-Science`](src/FiniteScience.idr):** Kept intentionally lean as the Layer 4 application facade (`import FiniteScience`) and entry point (`FiniteScience.Main`), reserved for an eventual user/application interface without coupling to lower-layer test suites.
+- **[`FinSc-Physics`](../FinSc-Physics)** & **[`FinSc-Physics-Wiki`](../FinSc-Physics-Wiki):** Symplectic mechanics, sparse wave stencils, alternating-spinor nested-`Box` gauge holonomy, and flux-balance conservation laws.
+- **[`FinSc-Action-Dynamics`](../FinSc-Action-Dynamics)** & **[`FinSc-Action-Dynamics-Wiki`](../FinSc-Action-Dynamics-Wiki):** Optional Layer 5 catalog of 60 physical laws and exact rational empirical benchmarks.
+- **[`Finite-Science`](src/FiniteScience.idr):** Kept intentionally lean as the top-of-stack application facade (`import FiniteScience`) and entry point (`FiniteScience.Main`), reserved for an eventual user/application interface without coupling to lower-layer test suites.
 
 ---
 
@@ -50,7 +55,10 @@ cd FinSc-SpaceTime && idris2 --build finsc-spacetime.ipkg && idris2 --install fi
 # 3. Layer 3: Non-Perturbing Observer Library & BlackBoxLab
 cd FinSc-Lens && idris2 --build finsc-lens.ipkg && idris2 --install finsc-lens.ipkg && cd ..
 
-# 4. Layer 4: Application Shell
+# 4. Layer 4: Core Physics Laws
+cd FinSc-Physics && idris2 --build finsc-physics.ipkg && idris2 --install finsc-physics.ipkg && cd ..
+
+# 5. Top-of-Stack Application Shell
 cd Finite-Science && idris2 --build finite-science.ipkg && ./build/exec/finite-science
 ```
 

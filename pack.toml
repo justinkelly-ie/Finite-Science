@@ -17,3 +17,8 @@ ipkg = "finsc-spacetime.ipkg"
 type = "local"
 path = "../FinSc-Lens"
 ipkg = "finsc-lens.ipkg"
+
+[custom.all.finsc-physics]
+type = "local"
+path = "../FinSc-Physics"
+ipkg = "finsc-physics.ipkg"
