@@ -33,7 +33,7 @@ Finite-Science  (Top-of-Stack Application Facade & Eventual Interface Shell; opt
 - **[`FinSc-SpaceTime`](../FinSc-SpaceTime)** & **[`FinSc-SpaceTime-Wiki`](../FinSc-SpaceTime-Wiki):** `Time.{Horizon, Stream}` horizons/pacing, affine & projective rational trigonometry (`Proportion`, `Rotor`, `GohSpread`, Chromogeometry, Special Relativity, Regge curvature) plus frame-blind local evolution (`ClosedBox`, zero-tag 5-shape root codec).
 - **[`FinSc-Lens`](../FinSc-Lens)** & **[`FinSc-Lens-Wiki`](../FinSc-Lens-Wiki/README.md):** Observer horizons (`HorizonSpec`, `Dec`/`Subset` boundary guards), `TopologicalRelic` skeletons, exact `Proportion` / `Rotor` readouts, polymorphic `BlackBoxLab`, and the complete multi-observer experimental audit suite (supports `--quick` for fast iteration).
 - **[`FinSc-Physics`](../FinSc-Physics)** & **[`FinSc-Physics-Wiki`](../FinSc-Physics-Wiki):** Symplectic mechanics, sparse wave stencils, alternating-spinor nested-`Box` gauge holonomy, and flux-balance conservation laws.
-- **[`FinSc-Action-Dynamics`](../FinSc-Action-Dynamics)** & **[`FinSc-Action-Dynamics-Wiki`](../FinSc-Action-Dynamics-Wiki):** Optional Layer 5 catalog of 70 physical laws and exact rational empirical benchmarks.
+- **[`FinSc-Action-Dynamics`](../FinSc-Action-Dynamics)** & **[`FinSc-Action-Dynamics-Wiki`](../FinSc-Action-Dynamics-Wiki):** Optional Layer 5 catalog of 80 physical laws and exact rational empirical benchmarks.
 - **[`Finite-Science`](src/FiniteScience.idr):** Kept intentionally lean as the top-of-stack application facade (`import FiniteScience`) and entry point (`FiniteScience.Main`), reserved for an eventual user/application interface without coupling to lower-layer test suites.
 
 ---
