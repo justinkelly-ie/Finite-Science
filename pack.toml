@@ -22,3 +22,8 @@ ipkg = "finsc-lens.ipkg"
 type = "local"
 path = "../FinSc-Physics"
 ipkg = "finsc-physics.ipkg"
+
+[custom.all.finsc-action-dynamics]
+type = "local"
+path = "../FinSc-Action-Dynamics"
+ipkg = "finsc-action-dynamics.ipkg"

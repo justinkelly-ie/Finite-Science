@@ -6,35 +6,38 @@ title: Finite-Science README
 
 **Top-of-the-stack application and interface shell built purely from finite multisets of Black (`+1`) and Red (`-1`) boxes — no floating-point numbers, no pre-built grid walls, and no external clock.**
 
-All mathematics, blind dynamics, non-perturbing observer lenses, and experimental verification suites are cleanly separated across a strict four-layer DAG so each library's `*-Wiki` tests only need to rerun when that library changes:
+All mathematics, blind dynamics, observer-independent physical laws, and non-perturbing external observer lenses are cleanly separated across a diamond DAG so each library's `*-Wiki` tests only need to rerun when its upstream branch changes:
 
 ```text
-FinSc-Box       (Layer 1: Pure Nested Box, RecBox, PolyNumber, Space n, Dec/Subset)
-    │             └── Verified by FinSc-Box-Wiki
-    ▼
-FinSc-SpaceTime (Layer 2: Time.{Horizon, Stream}, Geometry.{Affine, Projective, GohSpread} + Blind Dynamics — App1, NoThrow)
-    │             └── Verified by FinSc-SpaceTime-Wiki
-    ▼
-FinSc-Lens      (Layer 3: ExternalLens, Horizons, Proportion/Rotor Readouts & BlackBoxLab)
-    │             └── Verified by FinSc-Lens-Wiki (includes full multi-observer experiment suite)
-    ▼
-FinSc-Physics   (Layer 4: Variational Mechanics, Gauge/Spin & Conservation Laws)
-    │             └── Verified by FinSc-Physics-Wiki
-    ▼
-Finite-Science  (Top-of-Stack Application Facade & Eventual Interface Shell; optional Layer 5: FinSc-Action-Dynamics)
-                  └── Documented by Finite-Science-Wiki
+                FinSc-Box       (Layer 1: Pure Nested Box, RecBox, PolyNumber/Goh, Space n, Dec/Subset)
+                    │             └── Verified by FinSc-Box-Wiki
+                    ▼
+             FinSc-SpaceTime    (Layer 2: Time.{Horizon, Stream}, Geometry.{Affine, Projective} + 4-Channel Dynamics)
+               ╱         ╲        └── Verified by FinSc-SpaceTime-Wiki
+              ▼           ▼
+   FinSc-Physics        FinSc-Lens (External Observer Branch: ExternalLens, Horizons, Readouts & Universe Lab)
+ (Operator Kernel)          │      └── Verified by FinSc-Lens-Wiki
+        │                   │
+        ▼                   │
+FinSc-Action-Dynamics       │
+ (91 Laws & Catalog)        │
+        │                   │
+         ╲                 ╱
+          ▼               ▼
+           Finite-Science       (Top-of-Stack Application Facade & Eventual Interface Shell)
+                                  └── Verified by Finite-Science-Wiki
 ```
 
 ---
 
 ## Architecture & Incremental Verification
 
-- **[`FinSc-Box`](../FinSc-Box)** & **[`FinSc-Box-Wiki`](../FinSc-Box-Wiki):** Domain-free nested `Box` & `RecBox` algebra, `PolyNumber`, `QuadraticTriple`, `MultisetCodec`, streaming peel-work ordering, and QuickCheck property tests.
-- **[`FinSc-SpaceTime`](../FinSc-SpaceTime)** & **[`FinSc-SpaceTime-Wiki`](../FinSc-SpaceTime-Wiki):** `Time.{Horizon, Stream}` horizons/pacing, affine & projective rational trigonometry (`Proportion`, `Rotor`, `GohSpread`, Chromogeometry, Special Relativity, Regge curvature) plus frame-blind local evolution (`ClosedBox`, zero-tag 5-shape root codec).
-- **[`FinSc-Lens`](../FinSc-Lens)** & **[`FinSc-Lens-Wiki`](../FinSc-Lens-Wiki/README.md):** Observer horizons (`HorizonSpec`, `Dec`/`Subset` boundary guards), `SupportResidue` skeletons, exact `Proportion` / `Rotor` readouts, linear `Universe` runners, and the complete multi-observer experimental audit suite (supports `--quick` for fast iteration).
-- **[`FinSc-Physics`](../FinSc-Physics)** & **[`FinSc-Physics-Wiki`](../FinSc-Physics-Wiki):** Symplectic mechanics, sparse wave stencils, alternating-spinor nested-`Box` gauge holonomy, and flux-balance conservation laws.
-- **[`FinSc-Action-Dynamics`](../FinSc-Action-Dynamics)** & **[`FinSc-Action-Dynamics-Wiki`](../FinSc-Action-Dynamics-Wiki):** Optional Layer 5 catalog of 90 physical laws and 10 exact rational empirical benchmarks.
-- **[`Finite-Science`](src/FiniteScience.idr):** Kept intentionally lean as the top-of-stack application facade (`import FiniteScience`) and entry point (`FiniteScience.Main`), reserved for an eventual user/application interface without coupling to lower-layer test suites.
+- **[`FinSc-Box`](../FinSc-Box)** & **[`FinSc-Box-Wiki`](../FinSc-Box-Wiki):** Domain-free nested `Box` & `RecBox` algebra, `PolyNumber` & Cigler–Herbig Goh spread divisor factorization (`spreadZ`, `gohPsiFactor`), `QuadraticTriple`, `MultisetCodec`, streaming peel-work ordering, and QuickCheck property tests.
+- **[`FinSc-SpaceTime`](../FinSc-SpaceTime)** & **[`FinSc-SpaceTime-Wiki`](../FinSc-SpaceTime-Wiki):** `Time.{Horizon, Stream}` horizons/pacing, affine & projective rational trigonometry (`Proportion`, `Rotor`, Chromogeometry, Special Relativity, Regge curvature) plus frame-blind 4-channel local evolution (`ClosedBox`, zero-tag 5-shape root codec).
+- **[`FinSc-Lens`](../FinSc-Lens)** & **[`FinSc-Lens-Wiki`](../FinSc-Lens-Wiki/README.md):** External observer branch (`ExternalLens`, `homogPolyLens`, `HorizonSpec`, `Dec`/`Subset` boundary guards), `SupportResidue` skeletons, exact `Proportion` / `Rotor` readouts, linear `Universe` runners, and the multi-observer experimental audit suite (supports `--quick`).
+- **[`FinSc-Physics`](../FinSc-Physics)** & **[`FinSc-Physics-Wiki`](../FinSc-Physics-Wiki):** Observer-independent algebraic physics operator kernel: symplectic mechanics, sparse wave stencils, coordinate-free planar/quaternion/grade-flip spinor holonomy, flux-balance conservation laws, and the `FirstFiveTicks` `0D -> 3+1D` `App1` emergence trace.
+- **[`FinSc-Action-Dynamics`](../FinSc-Action-Dynamics)** & **[`FinSc-Action-Dynamics-Wiki`](../FinSc-Action-Dynamics-Wiki):** Observer-independent catalog of 91 constructive physical laws and 10 exact rational empirical benchmarks.
+- **[`Finite-Science`](src/FiniteScience.idr):** Top-of-stack application facade (`import FiniteScience`) uniting both branches (`FinScActionDynamics` + `FinScLens`) for an eventual user/application interface.
 
 ---
 
